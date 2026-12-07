@@ -1,0 +1,32 @@
+{
+  "name": "hal-nexus",
+  "version": "3.0.0",
+  "description": "HAL-Nexus | Aplicación de Escritorio Descargable y Suite Web Forense de Telemetría y Diagnóstico de Hardware 3D — Kevin Alexis Bahamonde Cárdenas",
+  "author": "Kevin Alexis Bahamonde Cárdenas <alexis.bahamonde172@gmail.com>",
+  "main": "electron-main.js",
+  "server": {
+    "host": "0.0.0.0",
+    "port": 5173
+  },
+  "type": "commonjs",
+  "dependencies": {
+    "@capacitor/android": "^9.1.1",
+    "@capacitor/core": "^9.1.1",
+    "@capacitor/device": "^9.0.2",
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "gsap": "^3.15.0",
+    "lucide-react": "^1.61.0",
+    "mysql2": "^3.24.6",
+    "socket.io": "^4.8.4",
+    "systeminformation": "^5.33.16",
+    "three": "^0.186.1"
+  },
+  "allowScripts": {
+    "electron@35.7.5": true,
+    "electron-winstaller@5.4.0": true
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.1.1"
+  }
+}

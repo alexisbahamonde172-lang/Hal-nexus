@@ -1,0 +1,8 @@
+{
+  "appId": "com.halnexus.app",
+  "appName": "HAL-Nexus",
+  "webDir": "dist",
+  "server": {
+    "cleartext": true
+  }
+}
