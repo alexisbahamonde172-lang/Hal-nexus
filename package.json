@@ -27,6 +27,8 @@
     "electron-winstaller@5.4.0": true
   },
   "devDependencies": {
-    "@capacitor/cli": "^9.1.1"
+    "@capacitor/cli": "^9.1.1",
+    "electron": "^45.6.1",
+    "electron-builder": "^26.18.0"
   }
 }
